@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-label="dsh-singing">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1730"/>
+      <stop offset="0.55" stop-color="#16295c"/>
+      <stop offset="1" stop-color="#2b4fb8"/>
+    </linearGradient>
+    <linearGradient id="note" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#bcd0ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="260" fill="url(#bg)"/>
+  <g opacity="0.16" fill="none" stroke="#9db8ff" stroke-width="2">
+    <circle cx="820" cy="130" r="70"/>
+    <circle cx="820" cy="130" r="105"/>
+    <circle cx="820" cy="130" r="145"/>
+  </g>
+  <g transform="translate(64 70)">
+    <rect x="0" y="0" width="120" height="120" rx="30" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.28)"/>
+    <g transform="translate(30 28) scale(2.6)" fill="url(#note)">
+      <rect x="17" y="4" width="3.4" height="22" rx="1.7"/>
+      <ellipse cx="13.2" cy="26" rx="6.6" ry="4.7" transform="rotate(-18 13.2 26)"/>
+      <path d="M20.4 4c5.8 1.4 9.2 4.8 9.8 10.2-3.3-4-6.3-6-9.8-6.7z"/>
+    </g>
+  </g>
+  <g fill="#f5f8ff" font-family="-apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif">
+    <text x="216" y="128" font-size="46" font-weight="700" letter-spacing="0.5">dsh-singing</text>
+    <text x="218" y="170" font-size="20" fill="#b7c6ee">工作 BGM · DeepSeek Harness 插件</text>
+    <text x="218" y="202" font-size="14" fill="#8fa3d6">选中工作区工作时自动播放 · 空闲暂停 · 面板切歌与进度拖动</text>
+  </g>
+</svg>
