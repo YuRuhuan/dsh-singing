@@ -1,0 +1,61 @@
+{
+  "name": "dsh-singing",
+  "version": "0.2.2",
+  "description": "默认工作区有会话在干活时循环播放音乐，全部停下就暂停，下次开工接着放；右上角鲸鱼尾面板可查看进度、拖动、切歌、导入/删除 mp3 和选择触发工作区。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "scripts",
+    "locale",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "music",
+    "bgm"
+  ],
+  "homepage": "https://github.com/YuRuhuan/dsh-singing#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YuRuhuan/dsh-singing.git"
+  },
+  "bugs": {
+    "url": "https://github.com/YuRuhuan/dsh-singing/issues"
+  },
+  "author": "YuRuhuan",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check": "node --check index.js && node --check client.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}
