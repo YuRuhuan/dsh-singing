@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Work music",
+    "description": "Plays the playlist while a session in the default workspace is running, pauses when every session there is idle. The whale-tail button in the header opens a panel with progress, seeking, previous/next, pause and mp3 import. No model calls, no tokens.",
+    "detail": "docs/DETAIL.md"
+  }
+}
